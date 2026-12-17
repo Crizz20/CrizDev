@@ -105,9 +105,9 @@
     "visitProject": "Ver proyecto",
     "viewPreview": "Ampliar vista",
     "project1": {
-      "title": "Sistema de Gestión Empresarial",
-      "description": "Plataforma full-stack para el control de inventario, pedidos, clientes y gestión de devoluciones.",
-      "stack": ["Next.js", "Tailwind CSS", "MongoDB"]
+      "title": "TutorMatch",
+      "description": "Plataforma de asignación y matching de tutores con motor de ranking ponderado por horario, experiencia y carga, normalización de materias y panel de coordinación protegido con sesiones HMAC.",
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS"]
     },
     "project2": {
       "title": "ByteMarket — E-commerce",

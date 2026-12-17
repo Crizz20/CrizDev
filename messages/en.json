@@ -105,9 +105,9 @@
     "visitProject": "Visit project",
     "viewPreview": "View preview",
     "project1": {
-      "title": "Enterprise Management System",
-      "description": "Full-stack platform for inventory control, orders, customers, and returns management.",
-      "stack": ["Next.js", "Tailwind CSS", "MongoDB"]
+      "title": "TutorMatch",
+      "description": "Tutor matching and assignment platform featuring a weighted ranking engine (schedule overlap, experience, and workload), accent-insensitive subject search, and a coordinator dashboard secured with HMAC-signed sessions.",
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS"]
     },
     "project2": {
       "title": "ByteMarket — E-commerce",

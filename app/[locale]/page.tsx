@@ -33,7 +33,7 @@ const toolCategories = [
 ] as const;
 
 const projects = [
-  { id: "project1", src: "/images/proyec1.jpg" },
+  { id: "project1", src: "/images/tutormatch.jpg" },
   {
     id: "project2",
     src: "/images/proyec2.jpg",
