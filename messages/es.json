@@ -139,6 +139,21 @@
       "title": "Professional Scrum Master",
       "provider": "Platzi",
       "duration": "12 horas"
+    },
+    "cloudAssociate": {
+      "title": "Cloud Computing Certified Associate (CCCA)",
+      "provider": "ITCertificate",
+      "duration": "Sep 2026"
+    },
+    "cloudProfessional": {
+      "title": "Cloud Computing Professional (CCCP)",
+      "provider": "ITCertificate",
+      "duration": "Sep 2026"
+    },
+    "cloudSpecialist": {
+      "title": "Cloud Computing Certified Specialist (CCCS)",
+      "provider": "ITCertificate",
+      "duration": "Sep 2026"
     }
   },
   "Footer": {

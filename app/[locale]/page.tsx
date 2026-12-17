@@ -13,8 +13,29 @@ const certificates = [
   { id: "mongo", src: "/images/Mongo.jpg", alt: "MongoDB Certificate" },
   { id: "coursera", src: "/images/cursera.jpg", alt: "Crehana - tecMD Certificate" },
   { id: "platzi", src: "/images/platzi.jpg", alt: "Platzi Certificate" },
+  {
+    id: "cloudAssociate",
+    src: "/images/cloud-associate.jpg",
+    alt: "Cloud Computing Certified Associate (CCCA) Certificate",
+  },
+  {
+    id: "cloudProfessional",
+    src: "/images/cloud-professional.jpg",
+    alt: "Cloud Computing Professional (CCCP) Certificate",
+  },
+  {
+    id: "cloudSpecialist",
+    src: "/images/cloud-specialist.jpg",
+    alt: "Cloud Computing Certified Specialist (CCCS) Certificate",
+  },
 ] as const satisfies ReadonlyArray<{
-  id: "mongo" | "coursera" | "platzi";
+  id:
+    | "mongo"
+    | "coursera"
+    | "platzi"
+    | "cloudAssociate"
+    | "cloudProfessional"
+    | "cloudSpecialist";
   src: string;
   alt: string;
 }>;
