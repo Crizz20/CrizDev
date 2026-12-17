@@ -103,6 +103,8 @@
     "subtitle": "Una selección de sistemas web, APIs e infraestructura que he construido.",
     "imageUnavailable": "Imagen no disponible",
     "visitProject": "Ver proyecto",
+    "liveDemo": "Ver proyecto",
+    "viewRepository": "Ver repositorio",
     "viewPreview": "Ampliar vista",
     "project1": {
       "title": "TutorMatch",
@@ -113,11 +115,6 @@
       "title": "ByteMarket — E-commerce",
       "description": "Tienda virtual completa con catálogo dinámico, carrito de compras y gestión de productos.",
       "stack": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"]
-    },
-    "project3": {
-      "title": "Buscador Visual — API de Pixabay",
-      "description": "Aplicación web conectada a la API externa de Pixabay con búsqueda filtrada, paginación y persistencia de favoritos.",
-      "stack": ["Next.js", "Tailwind CSS", "MongoDB Atlas"]
     },
     "project4": {
       "title": "API REST Empresarial",

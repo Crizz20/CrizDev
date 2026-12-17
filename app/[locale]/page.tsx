@@ -33,20 +33,37 @@ const toolCategories = [
 ] as const;
 
 const projects = [
-  { id: "project1", src: "/images/tutormatch.jpg" },
+  {
+    id: "project1",
+    src: "/images/tutormatch.jpg",
+    link: "https://tutor-match.vercel.app/",
+    cta: "liveDemo",
+  },
   {
     id: "project2",
     src: "/images/proyec2.jpg",
     link: "https://proyecto-ecommers.vercel.app/",
+    cta: "visitProject",
   },
-  { id: "project3", src: "/images/proyec3.jpg" },
-  { id: "project4" },
+  {
+    id: "project4",
+    link: "https://github.com/Crizz20/Api_springboot",
+    cta: "viewRepository",
+  },
 ] as const;
 
 function ExternalLink() {
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <path d="M7 17 17 7M9 7h8v8" />
+    </svg>
+  );
+}
+
+function GitHubIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+      <path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.36 9.36 0 0 1 2.5-.34c.85 0 1.71.12 2.5.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z" />
     </svg>
   );
 }
@@ -340,11 +357,13 @@ export default function HomePage() {
             <p className="mt-3 text-zinc-400">{tProj("subtitle")}</p>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((project) => {
               const title = tProj(`${project.id}.title`);
               const src = "src" in project ? project.src : undefined;
               const link = "link" in project ? project.link : undefined;
+              const cta = "cta" in project ? project.cta : "visitProject";
+              const isRepo = cta === "viewRepository";
               const stack = tProj.raw(`${project.id}.stack`) as string[];
 
               const openPreview = () =>
@@ -433,8 +452,8 @@ export default function HomePage() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-3 py-1.5 font-mono text-xs font-semibold text-zinc-950 transition-colors hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
                         >
-                          {tProj("visitProject")}
-                          <ExternalLink />
+                          {tProj(cta)}
+                          {isRepo ? <GitHubIcon /> : <ExternalLink />}
                         </a>
                       )}
                     </div>

@@ -103,6 +103,8 @@
     "subtitle": "A selection of web systems, APIs, and infrastructure I have built.",
     "imageUnavailable": "Image not available",
     "visitProject": "Visit project",
+    "liveDemo": "Live demo",
+    "viewRepository": "View repository",
     "viewPreview": "View preview",
     "project1": {
       "title": "TutorMatch",
@@ -113,11 +115,6 @@
       "title": "ByteMarket — E-commerce",
       "description": "Full-featured online store with dynamic catalog, shopping cart, and product management.",
       "stack": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"]
-    },
-    "project3": {
-      "title": "Visual Search App — Pixabay API",
-      "description": "Web application integrated with the external Pixabay API featuring filtered search, pagination, and favorites persistence.",
-      "stack": ["Next.js", "Tailwind CSS", "MongoDB Atlas"]
     },
     "project4": {
       "title": "Enterprise REST API",
