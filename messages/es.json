@@ -1,83 +1,151 @@
 {
   "Home": {
-    "subtitle": "Desarrollador Backend",
+    "subtitle": "Desarrollador de Software | Arquitectura Web, Cloud & Automatización",
     "name": "Christian David Espinel Moreno",
-    "view": "Ver CV",
-    "download": "Descargar CV"
+    "availability": "Disponible para oportunidades • Colombia / Remoto",
+    "summary": "Construyo aplicaciones web modernas, APIs escalables e infraestructura lista para producción, combinando desarrollo full-stack, Linux y cloud.",
+    "ctaPrimary": "Hablemos",
+    "ctaSecondary": "Ver Proyectos",
+    "focusStack": "Java • Next.js • Docker • Cloud",
+    "photoAlt": "Foto de perfil de Christian David Espinel"
   },
   "Nav": {
+    "logo": "CrizDev",
     "about": "Acerca de mí",
     "tools": "Herramientas",
     "projects": "Proyectos",
     "certificates": "Certificados",
-    "contactMe": "Contáctame"
-  }
-  ,
+    "contactMe": "Contáctame",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "SectionLabels": {
+    "about": "01 // PERFIL TÉCNICO",
+    "stack": "02 // STACK & INFRAESTRUCTURA",
+    "projects": "03 // TRABAJO SELECCIONADO",
+    "certificates": "04 // CREDENCIALES",
+    "contact": "05 // CONTACTO"
+  },
+  "Common": {
+    "close": "Cerrar"
+  },
   "Contact": {
-
     "nameLabel": "Nombre",
     "emailLabel": "Correo electrónico",
     "messageLabel": "Mensaje",
     "submitButton": "Enviar mensaje",
+    "sending": "Enviando...",
     "successMessage": "¡Mensaje enviado con éxito!",
-    "errorMessage": "Hubo un error al enviar el mensaje."
-  }
-  ,
+    "errorMessage": "Hubo un error al enviar el mensaje.",
+    "sectionTitle": "Trabajemos juntos",
+    "sectionSubtitle": "¿Tienes un proyecto o una oportunidad? Escríbeme y te responderé lo antes posible.",
+    "infoHeading": "Contacto directo",
+    "locationLabel": "Ubicación",
+    "locationValue": "Colombia / Remoto",
+    "availabilityLabel": "Disponibilidad",
+    "availabilityValue": "Abierto a oportunidades",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn",
+    "formHeading": "Envíame un mensaje"
+  },
   "About": {
     "title": "Acerca de mí",
-    "p1": "Soy una persona orientada al trabajo en equipo, escuchando ideas y proponiendo. Me adapto fácilmente a diferentes entornos y mantengo una actitud positiva que contribuye a generar un buen ambiente laboral.",
-    "p2": "Soy estudiante universitario en formación en el área de programación, con experiencia en computación en la nube y metodologías ágiles. A lo largo de mi formación, he asumido roles de liderazgo, coordinando equipos de trabajo y fomentando la colaboración para lograr objetivos comunes de manera eficiente."
-  }
-    ,
-    "Tools": {
-      "title": "Herramientas y Servicios",
-      "subtitle": "Tecnologías y plataformas con las que trabajo — formal y amigable",
-      "next": { "formal": "Next.js", "friendly": "Next — SSR y React" },
-      "node": { "formal": "Node.js", "friendly": "Node — runtime de JS" },
-      "js": { "formal": "JavaScript", "friendly": "JS — Lenguaje de la web" },
-      "aws": { "formal": "AWS", "friendly": "AWS — Servicios en la nube" },
-      "git": { "formal": "Git", "friendly": "Git — control de versiones" },
-      "github": { "formal": "GitHub", "friendly": "GitHub — hospedaje de código" },
-      "vercel": { "formal": "Vercel", "friendly": "Vercel — despliegues" },
-      "mongodb": { "formal": "MongoDB", "friendly": "MongoDB — BD NoSQL" },
-      "postgres": { "formal": "Postgres", "friendly": "Postgres — BD relacional" },
-      "typescript": { "formal": "Typescript", "friendly": "Typescript — Lenguage de codigo abierto" }
-    }
-      ,
-      "Certificates": {
-        "title": "Certificados",
-        "subtitle": "Certificados y badges seleccionados",
-        "mongo": {
-          "title": "Building GenAI Apps — Learning Badge Path",
-          "provider": "Mongo",
-          "duration": "7.5 horas"
-        },
-        "coursera": {
-          "title": "Git y GitHub",
-          "provider": "Crehana - tecMD",
-          "duration": "4.5 horas"
-        },
-        "platzi": {
-          "title": "Professional Scrum Master",
-          "provider": "Platzi",
-          "duration": "12 horas"
+    "p1": "Soy desarrollador de software y estudiante de Tecnología en Desarrollo de Software en UNIMINUTO, especializado en construir aplicaciones web modernas, APIs escalables e infraestructura lista para producción. Combino el desarrollo full-stack con administración de servidores Linux, despliegue en la nube, optimización técnica y aseguramiento de calidad mediante pruebas automatizadas. Me caracterizo por el trabajo colaborativo bajo metodologías ágiles, la resolución estructurada de problemas y una visión orientada al impacto real del producto."
+  },
+  "Tools": {
+    "title": "Herramientas y Servicios",
+    "subtitle": "Stack tecnológico, infraestructura y herramientas que utilizo en producción",
+    "categories": {
+      "development": {
+        "title": "Desarrollo & Lenguajes",
+        "tools": {
+          "java": { "name": "Java 17", "description": "Backend empresarial y APIs robustas." },
+          "spring": { "name": "Spring Boot 3", "description": "APIs REST y servicios con Spring." },
+          "node": { "name": "Node.js", "description": "Servicios y APIs en JavaScript." },
+          "python": { "name": "Python", "description": "Automatización de scripts y procesamiento de datos." },
+          "typescript": { "name": "TypeScript", "description": "Tipado estático para código mantenible." },
+          "javascript": { "name": "JavaScript", "description": "Lenguaje base de la web." }
+        }
+      },
+      "frontend": {
+        "title": "Frontend & UI",
+        "tools": {
+          "next": { "name": "Next.js", "description": "SSR, enrutado y aplicaciones React." },
+          "angular": { "name": "Angular", "description": "SPAs empresariales estructuradas." },
+          "react": { "name": "React", "description": "Interfaces interactivas por componentes." },
+          "tailwind": { "name": "Tailwind CSS", "description": "Estilos utilitarios y diseño responsivo." }
+        }
+      },
+      "databases": {
+        "title": "Bases de Datos",
+        "tools": {
+          "postgresql": { "name": "PostgreSQL", "description": "Base de datos relacional avanzada." },
+          "mysql": { "name": "MySQL", "description": "Base de datos relacional para aplicaciones." },
+          "mongodb": { "name": "MongoDB / MongoDB Atlas", "description": "Base de datos NoSQL en la nube." }
+        }
+      },
+      "infrastructure": {
+        "title": "Infraestructura, Cloud & QA",
+        "tools": {
+          "docker": { "name": "Docker", "description": "Contenedores y despliegue reproducible." },
+          "aws": { "name": "AWS", "description": "Servicios cloud y hosting escalable." },
+          "linux": { "name": "Linux (CyberPanel / OpenLiteSpeed)", "description": "Administración de servidores y hosting." },
+          "cloudflare": { "name": "Cloudflare", "description": "DNS, CDN y seguridad de red." },
+          "vercel": { "name": "Vercel", "description": "Despliegues frontend continuos." },
+          "git": { "name": "Git / GitHub", "description": "Control de versiones y colaboración." },
+          "playwright": { "name": "Playwright / Jest", "description": "Pruebas automatizadas end-to-end y unitarias." }
         }
       }
-        ,
-        "Projects": {
-          "title": "Proyectos",
-          "subtitle": "Proyectos realizados — haz click para ver de cerca",
-          "project1": {
-            "title": "Sistema de Gestión Empresarial",
-            "description": "Gestión de productos, devoluciones, clientes y pedidos. Tecnologías: Next.js, Tailwind y MongoDB."
-          },
-          "project2": {
-            "title": "Ecommerse",
-            "description": "Tienda virtual. Tecnologías: Next.js, Typescript, Tailwind y Posgrest."
-          },
-          "project3": {
-            "title": "App wed consumiendo API de Pixabay",
-            "description": "Aplicación web que consume la API de Pixabay. Tecnologías: Next.js, Tailwind y MongoDB Atlas."
-          }
-        }
+    }
+  },
+  "Projects": {
+    "title": "Proyectos Destacados",
+    "subtitle": "Una selección de sistemas web, APIs e infraestructura que he construido.",
+    "imageUnavailable": "Imagen no disponible",
+    "visitProject": "Ver proyecto",
+    "viewPreview": "Ampliar vista",
+    "project1": {
+      "title": "Sistema de Gestión Empresarial",
+      "description": "Plataforma full-stack para el control de inventario, pedidos, clientes y gestión de devoluciones.",
+      "stack": ["Next.js", "Tailwind CSS", "MongoDB"]
+    },
+    "project2": {
+      "title": "ByteMarket — E-commerce",
+      "description": "Tienda virtual completa con catálogo dinámico, carrito de compras y gestión de productos.",
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"]
+    },
+    "project3": {
+      "title": "Buscador Visual — API de Pixabay",
+      "description": "Aplicación web conectada a la API externa de Pixabay con búsqueda filtrada, paginación y persistencia de favoritos.",
+      "stack": ["Next.js", "Tailwind CSS", "MongoDB Atlas"]
+    },
+    "project4": {
+      "title": "API REST Empresarial",
+      "description": "Servicio backend modular con arquitectura en capas, persistencia relacional y despliegue en contenedores.",
+      "stack": ["Java 17", "Spring Boot 3", "Spring Data JPA", "MySQL", "Docker"]
+    }
+  },
+  "Certificates": {
+    "title": "Certificaciones",
+    "subtitle": "Certificados y badges seleccionados",
+    "mongo": {
+      "title": "Building GenAI Apps — Learning Badge Path",
+      "provider": "MongoDB",
+      "duration": "7.5 horas"
+    },
+    "coursera": {
+      "title": "Git y GitHub",
+      "provider": "Crehana - tecMD",
+      "duration": "4.5 horas"
+    },
+    "platzi": {
+      "title": "Professional Scrum Master",
+      "provider": "Platzi",
+      "duration": "12 horas"
+    }
+  },
+  "Footer": {
+    "built": "Diseñado y construido con Next.js, Tailwind CSS y next-intl.",
+    "rights": "Todos los derechos reservados."
+  }
 }

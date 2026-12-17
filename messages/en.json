@@ -1,82 +1,151 @@
 {
   "Home": {
-    "subtitle": "Backend Developer",
+    "subtitle": "Software Developer | Web Architecture, Cloud & Automation",
     "name": "Christian David Espinel Moreno",
-    "view": "View CV",
-    "download": "Download CV"
+    "availability": "Available for opportunities • Colombia / Remote",
+    "summary": "I build modern web applications, scalable APIs, and production-ready infrastructure, combining full-stack development, Linux, and cloud.",
+    "ctaPrimary": "Let's talk",
+    "ctaSecondary": "View Projects",
+    "focusStack": "Java • Next.js • Docker • Cloud",
+    "photoAlt": "Profile photo of Christian David Espinel"
   },
   "Nav": {
+    "logo": "CrizDev",
     "about": "About me",
     "tools": "Tools",
     "projects": "Projects",
     "certificates": "Certificates",
-    "contactMe": "Contact me"
-  }
-  ,
+    "contactMe": "Contact me",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "SectionLabels": {
+    "about": "01 // TECHNICAL PROFILE",
+    "stack": "02 // STACK & INFRASTRUCTURE",
+    "projects": "03 // SELECTED WORK",
+    "certificates": "04 // CREDENTIALS",
+    "contact": "05 // CONTACT"
+  },
+  "Common": {
+    "close": "Close"
+  },
   "Contact": {
     "nameLabel": "Name",
     "emailLabel": "Email",
     "messageLabel": "Message",
     "submitButton": "Send message",
+    "sending": "Sending...",
     "successMessage": "Message sent successfully!",
-    "errorMessage": "There was an error sending the message."
-  }
-  ,
+    "errorMessage": "There was an error sending the message.",
+    "sectionTitle": "Let's work together",
+    "sectionSubtitle": "Have a project or an opportunity? Write to me and I'll reply as soon as possible.",
+    "infoHeading": "Direct contact",
+    "locationLabel": "Location",
+    "locationValue": "Colombia / Remote",
+    "availabilityLabel": "Availability",
+    "availabilityValue": "Open to opportunities",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn",
+    "formHeading": "Send me a message"
+  },
   "About": {
     "title": "About me",
-    "p1": "I am a team-oriented person, listening to ideas and contributing my own. I easily adapt to different environments and maintain a positive attitude that helps create a good work atmosphere.",
-    "p2": "I am a university student currently studying programming, with experience in cloud computing and agile methodologies. Throughout my education, I have taken on leadership roles, coordinating teams and fostering collaboration to achieve common goals efficiently."
-  }
-    ,
-    "Tools": {
-      "title": "Tools & Services",
-      "subtitle": "Technologies and platforms I work with — formal and friendly",
-      "next": { "formal": "Next.js", "friendly": "Next — SSR & React" },
-      "node": { "formal": "Node.js", "friendly": "Node — JS runtime" },
-      "js": { "formal": "JavaScript", "friendly": "JS — Language of the web" },
-      "aws": { "formal": "AWS", "friendly": "AWS — Cloud services" },
-      "git": { "formal": "Git", "friendly": "Git — version control" },
-      "github": { "formal": "GitHub", "friendly": "GitHub — code hosting" },
-      "vercel": { "formal": "Vercel", "friendly": "Vercel — deployments" },
-      "mongodb": { "formal": "MongoDB", "friendly": "MongoDB — NoSQL DB" },
-      "postgres": { "formal": "Postgres", "friendly": "Postgres — Relational DB" },
-      "typescript": { "formal": "Typescript", "friendly": "Typescript — Open source language" }
+    "p1": "I am a software developer and Software Development Technology student at UNIMINUTO, specializing in building modern web applications, scalable APIs, and production-ready infrastructure. I combine full-stack development with Linux server administration, cloud deployment, technical optimization, and quality assurance through automated testing. I thrive in collaborative agile environments, bringing structured problem-solving and a product-impact mindset."
+  },
+  "Tools": {
+    "title": "Tools & Services",
+    "subtitle": "Tech stack, infrastructure, and tools I use in production",
+    "categories": {
+      "development": {
+        "title": "Development & Languages",
+        "tools": {
+          "java": { "name": "Java 17", "description": "Enterprise backend and robust APIs." },
+          "spring": { "name": "Spring Boot 3", "description": "REST APIs and services with Spring." },
+          "node": { "name": "Node.js", "description": "JavaScript services and APIs." },
+          "python": { "name": "Python", "description": "Script automation and data processing." },
+          "typescript": { "name": "TypeScript", "description": "Static typing for maintainable code." },
+          "javascript": { "name": "JavaScript", "description": "The foundational language of the web." }
+        }
+      },
+      "frontend": {
+        "title": "Frontend & UI",
+        "tools": {
+          "next": { "name": "Next.js", "description": "SSR, routing, and React applications." },
+          "angular": { "name": "Angular", "description": "Structured enterprise SPAs." },
+          "react": { "name": "React", "description": "Interactive component-based UIs." },
+          "tailwind": { "name": "Tailwind CSS", "description": "Utility styles and responsive design." }
+        }
+      },
+      "databases": {
+        "title": "Databases",
+        "tools": {
+          "postgresql": { "name": "PostgreSQL", "description": "Advanced relational database." },
+          "mysql": { "name": "MySQL", "description": "Relational database for applications." },
+          "mongodb": { "name": "MongoDB / MongoDB Atlas", "description": "Cloud NoSQL database." }
+        }
+      },
+      "infrastructure": {
+        "title": "Infrastructure, Cloud & QA",
+        "tools": {
+          "docker": { "name": "Docker", "description": "Containers and reproducible deployment." },
+          "aws": { "name": "AWS", "description": "Cloud services and scalable hosting." },
+          "linux": { "name": "Linux (CyberPanel / OpenLiteSpeed)", "description": "Server administration and hosting." },
+          "cloudflare": { "name": "Cloudflare", "description": "DNS, CDN, and network security." },
+          "vercel": { "name": "Vercel", "description": "Continuous frontend deployments." },
+          "git": { "name": "Git / GitHub", "description": "Version control and collaboration." },
+          "playwright": { "name": "Playwright / Jest", "description": "Automated end-to-end and unit testing." }
+        }
+      }
     }
-      ,
-      "Certificates": {
-        "title": "Certificates",
-        "subtitle": "Selected certifications and badges",
-        "mongo": {
-          "title": "Building GenAI Apps — Learning Badge Path",
-          "provider": "Mongo",
-          "duration": "7.5 hours"
-        },
-        "coursera": {
-          "title": "Git and GitHub",
-          "provider": "Coursera",
-          "duration": "4.5 hours"
-        },
-        "platzi": {
-          "title": "Professional Scrum Master",
-          "provider": "Platzi",
-          "duration": "12 hours"
-        }
-      }
-      ,
-      "Projects": {
-        "title": "Projects",
-        "subtitle": "Completed projects — click to view larger",
-        "project1": {
-          "title": "Enterprise Management System",
-          "description": "Manage products, returns, customers and orders. Built with Next.js, Tailwind and MongoDB."
-        },
-        "project2": {
-          "title": "Ecommerce",
-          "description": "Online store. Technologies: Next.js, Typescript, Tailwind and PostgreSQL."
-        },
-        "project3": {
-          "title": "Web app consuming the Pixabay API",
-          "description": "Web app that consumes the Pixabay API. Built with Next.js, Tailwind and MongoDB Atlas."
-        }
-      }
+  },
+  "Projects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of web systems, APIs, and infrastructure I have built.",
+    "imageUnavailable": "Image not available",
+    "visitProject": "Visit project",
+    "viewPreview": "View preview",
+    "project1": {
+      "title": "Enterprise Management System",
+      "description": "Full-stack platform for inventory control, orders, customers, and returns management.",
+      "stack": ["Next.js", "Tailwind CSS", "MongoDB"]
+    },
+    "project2": {
+      "title": "ByteMarket — E-commerce",
+      "description": "Full-featured online store with dynamic catalog, shopping cart, and product management.",
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"]
+    },
+    "project3": {
+      "title": "Visual Search App — Pixabay API",
+      "description": "Web application integrated with the external Pixabay API featuring filtered search, pagination, and favorites persistence.",
+      "stack": ["Next.js", "Tailwind CSS", "MongoDB Atlas"]
+    },
+    "project4": {
+      "title": "Enterprise REST API",
+      "description": "Modular backend service with layered architecture, relational persistence, and containerized deployment.",
+      "stack": ["Java 17", "Spring Boot 3", "Spring Data JPA", "MySQL", "Docker"]
+    }
+  },
+  "Certificates": {
+    "title": "Certifications",
+    "subtitle": "Selected certifications and badges",
+    "mongo": {
+      "title": "Building GenAI Apps — Learning Badge Path",
+      "provider": "MongoDB",
+      "duration": "7.5 hours"
+    },
+    "coursera": {
+      "title": "Git & GitHub",
+      "provider": "Crehana - tecMD",
+      "duration": "4.5 hours"
+    },
+    "platzi": {
+      "title": "Professional Scrum Master",
+      "provider": "Platzi",
+      "duration": "12 hours"
+    }
+  },
+  "Footer": {
+    "built": "Designed and built with Next.js, Tailwind CSS, and next-intl.",
+    "rights": "All rights reserved."
+  }
 }

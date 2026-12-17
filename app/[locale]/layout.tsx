@@ -1,32 +1,59 @@
+import type { Metadata } from "next";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import "../globals.css";
 import Navbar from "../../components/navbar";
+
+const jakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
+  subsets: ["latin"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains",
+  subsets: ["latin"],
+});
+
+export async function generateMetadata({
+  params,
+}: {
+  params: any;
+}): Promise<Metadata> {
+  const { locale } = (await params) as { locale: string };
+  const isEn = locale === "en";
+
+  return {
+    title: isEn
+      ? "Christian David Espinel — Software Developer | Cloud & Automation"
+      : "Christian David Espinel — Desarrollador de Software | Cloud & Automatización",
+    description: isEn
+      ? "Software developer specializing in modern web applications, scalable APIs, and production-ready cloud infrastructure."
+      : "Desarrollador de software especializado en aplicaciones web modernas, APIs escalables e infraestructura cloud lista para producción.",
+  };
+}
 
 export default async function LocaleLayout({
   children,
   params,
 }: {
   children: React.ReactNode;
-  // params puede ser una promesa dependiendo de cómo Next lo pase
   params: any;
 }) {
-  // Asegurarnos de resolver params (algunos entornos lo proveen como promesa)
   const { locale } = (await params) as { locale: string };
 
-  // Cargar los mensajes directamente desde los JSON en build/runtime
   let messages;
   try {
     messages = (await import(`../../messages/${locale}.json`)).default;
   } catch (err) {
-    // Si no existe el archivo del locale, fallback a español
     messages = (await import(`../../messages/es.json`)).default;
   }
 
   return (
     <html lang={locale}>
-      <body>
+      <body
+        className={`${jakartaSans.variable} ${jetbrainsMono.variable} antialiased`}
+      >
         <NextIntlClientProvider locale={locale} messages={messages}>
-          {/* Navbar global dentro del provider para que use las traducciones */}
           <Navbar />
           {children}
         </NextIntlClientProvider>
@@ -34,8 +61,3 @@ export default async function LocaleLayout({
     </html>
   );
 }
-
-
-
-
-
