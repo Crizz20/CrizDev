@@ -50,7 +50,7 @@
   },
   "About": {
     "title": "Acerca de mí",
-    "p1": "Soy desarrollador de software y estudiante de Tecnología en Desarrollo de Software en UNIMINUTO, especializado en construir aplicaciones web modernas, APIs escalables e infraestructura lista para producción. Combino el desarrollo full-stack con administración de servidores Linux, despliegue en la nube, optimización técnica y aseguramiento de calidad mediante pruebas automatizadas. Me caracterizo por el trabajo colaborativo bajo metodologías ágiles, la resolución estructurada de problemas y una visión orientada al impacto real del producto."
+    "p1": "Soy desarrollador de software y estudiante de Tecnología en Desarrollo de Software en UNIMINUTO, con experiencia en desarrollo full-stack, APIs e infraestructura en la nube. He participado en proyectos web y de e-commerce con Shopify (Liquid), WordPress, React, Next.js y Node.js, complementando mi perfil con administración de servidores VPS en Linux, AWS, gestión de dominios, seguridad y optimización SEO técnica. Disfruto explorar nuevas tecnologías, integrar la IA en mis flujos de desarrollo y trabajar de forma colaborativa bajo metodologías ágiles, con foco en el detalle y la creación de productos digitales funcionales y escalables."
   },
   "Tools": {
     "title": "Herramientas y Servicios",
@@ -59,41 +59,109 @@
       "development": {
         "title": "Desarrollo & Lenguajes",
         "tools": {
-          "java": { "name": "Java 17", "description": "Backend empresarial y APIs robustas." },
-          "spring": { "name": "Spring Boot 3", "description": "APIs REST y servicios con Spring." },
-          "node": { "name": "Node.js", "description": "Servicios y APIs en JavaScript." },
-          "python": { "name": "Python", "description": "Automatización de scripts y procesamiento de datos." },
-          "typescript": { "name": "TypeScript", "description": "Tipado estático para código mantenible." },
-          "javascript": { "name": "JavaScript", "description": "Lenguaje base de la web." }
+          "java": {
+            "name": "Java 17",
+            "description": "Backend empresarial y APIs robustas."
+          },
+          "spring": {
+            "name": "Spring Boot 3",
+            "description": "APIs REST y servicios con Spring."
+          },
+          "node": {
+            "name": "Node.js",
+            "description": "Servicios y APIs en JavaScript."
+          },
+          "python": {
+            "name": "Python",
+            "description": "Automatización de scripts y procesamiento de datos."
+          },
+          "typescript": {
+            "name": "TypeScript",
+            "description": "Tipado estático para código mantenible."
+          },
+          "javascript": {
+            "name": "JavaScript",
+            "description": "Lenguaje base de la web."
+          }
         }
       },
       "frontend": {
         "title": "Frontend & UI",
         "tools": {
-          "next": { "name": "Next.js", "description": "SSR, enrutado y aplicaciones React." },
-          "angular": { "name": "Angular", "description": "SPAs empresariales estructuradas." },
-          "react": { "name": "React", "description": "Interfaces interactivas por componentes." },
-          "tailwind": { "name": "Tailwind CSS", "description": "Estilos utilitarios y diseño responsivo." }
+          "next": {
+            "name": "Next.js",
+            "description": "SSR, enrutado y aplicaciones React."
+          },
+          "angular": {
+            "name": "Angular",
+            "description": "SPAs empresariales estructuradas."
+          },
+          "react": {
+            "name": "React",
+            "description": "Interfaces interactivas por componentes."
+          },
+          "tailwind": {
+            "name": "Tailwind CSS",
+            "description": "Estilos utilitarios y diseño responsivo."
+          },
+          "shopify": {
+            "name": "Shopify (Liquid)",
+            "description": "Tiendas e-commerce y secciones personalizadas."
+          },
+          "wordpress": {
+            "name": "WordPress",
+            "description": "Sitios web, WooCommerce y optimización con Elementor."
+          }
         }
       },
       "databases": {
         "title": "Bases de Datos",
         "tools": {
-          "postgresql": { "name": "PostgreSQL", "description": "Base de datos relacional avanzada." },
-          "mysql": { "name": "MySQL", "description": "Base de datos relacional para aplicaciones." },
-          "mongodb": { "name": "MongoDB / MongoDB Atlas", "description": "Base de datos NoSQL en la nube." }
+          "postgresql": {
+            "name": "PostgreSQL",
+            "description": "Base de datos relacional avanzada."
+          },
+          "mysql": {
+            "name": "MySQL",
+            "description": "Base de datos relacional para aplicaciones."
+          },
+          "mongodb": {
+            "name": "MongoDB / MongoDB Atlas",
+            "description": "Base de datos NoSQL en la nube."
+          }
         }
       },
       "infrastructure": {
         "title": "Infraestructura, Cloud & QA",
         "tools": {
-          "docker": { "name": "Docker", "description": "Contenedores y despliegue reproducible." },
-          "aws": { "name": "AWS", "description": "Servicios cloud y hosting escalable." },
-          "linux": { "name": "Linux (CyberPanel / OpenLiteSpeed)", "description": "Administración de servidores y hosting." },
-          "cloudflare": { "name": "Cloudflare", "description": "DNS, CDN y seguridad de red." },
-          "vercel": { "name": "Vercel", "description": "Despliegues frontend continuos." },
-          "git": { "name": "Git / GitHub", "description": "Control de versiones y colaboración." },
-          "playwright": { "name": "Playwright / Jest", "description": "Pruebas automatizadas end-to-end y unitarias." }
+          "docker": {
+            "name": "Docker",
+            "description": "Contenedores y despliegue reproducible."
+          },
+          "aws": {
+            "name": "AWS",
+            "description": "Servicios cloud y hosting escalable."
+          },
+          "linux": {
+            "name": "Linux VPS (CyberPanel / OpenLiteSpeed)",
+            "description": "Administración de servidores VPS, DNS y hosting."
+          },
+          "cloudflare": {
+            "name": "Cloudflare",
+            "description": "DNS, CDN y seguridad de red."
+          },
+          "vercel": {
+            "name": "Vercel",
+            "description": "Despliegues frontend continuos."
+          },
+          "git": {
+            "name": "Git / GitHub",
+            "description": "Control de versiones y colaboración."
+          },
+          "playwright": {
+            "name": "Playwright / Jest",
+            "description": "Pruebas automatizadas end-to-end y unitarias."
+          }
         }
       }
     }
@@ -109,17 +177,48 @@
     "project1": {
       "title": "TutorMatch",
       "description": "Plataforma de asignación y matching de tutores con motor de ranking ponderado por horario, experiencia y carga, normalización de materias y panel de coordinación protegido con sesiones HMAC.",
-      "stack": ["Next.js", "TypeScript", "Tailwind CSS"]
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
     },
     "project2": {
       "title": "ByteMarket — E-commerce",
       "description": "Tienda virtual completa con catálogo dinámico, carrito de compras y gestión de productos.",
-      "stack": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"]
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL"
+      ]
     },
     "project4": {
       "title": "API REST Empresarial",
       "description": "Servicio backend modular con arquitectura en capas, persistencia relacional y despliegue en contenedores.",
-      "stack": ["Java 17", "Spring Boot 3", "Spring Data JPA", "MySQL", "Docker"]
+      "stack": [
+        "Java 17",
+        "Spring Boot 3",
+        "Spring Data JPA",
+        "MySQL",
+        "Docker"
+      ]
+    },
+    "clientWork": {
+      "title": "Trabajo para clientes · Shopify",
+      "subtitle": "Tiendas y sitios en los que participé en diseño y personalización durante mi prestación de servicios.",
+      "liveStore": "Ver tienda",
+      "nuo": {
+        "title": "Nuo Skin Lab — E-commerce en Shopify",
+        "description": "Diseño y personalización completa del storefront en Shopify para un cliente de El Creativo Web durante mi prestación de servicios, implementando secciones a medida con Liquid, HTML5, CSS3 y JavaScript. La etapa de operación y evolución posterior quedó en manos del cliente/agencia al finalizar el contrato.",
+        "stack": [
+          "Shopify",
+          "Liquid",
+          "HTML5",
+          "CSS3",
+          "JavaScript"
+        ]
+      }
     }
   },
   "Certificates": {

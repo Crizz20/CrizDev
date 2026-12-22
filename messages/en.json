@@ -50,7 +50,7 @@
   },
   "About": {
     "title": "About me",
-    "p1": "I am a software developer and Software Development Technology student at UNIMINUTO, specializing in building modern web applications, scalable APIs, and production-ready infrastructure. I combine full-stack development with Linux server administration, cloud deployment, technical optimization, and quality assurance through automated testing. I thrive in collaborative agile environments, bringing structured problem-solving and a product-impact mindset."
+    "p1": "I am a software developer and Software Development Technology student at UNIMINUTO, with experience in full-stack development, APIs, and cloud infrastructure. I have built and contributed to web and e-commerce projects using Shopify (Liquid), WordPress, React, Next.js, and Node.js, complemented by Linux VPS administration, AWS, domain management, security, and technical SEO optimization. I enjoy exploring new technologies, integrating AI into my development workflows, and collaborating under agile methodologies, with strong attention to detail and a focus on building functional, scalable digital products."
   },
   "Tools": {
     "title": "Tools & Services",
@@ -73,7 +73,9 @@
           "next": { "name": "Next.js", "description": "SSR, routing, and React applications." },
           "angular": { "name": "Angular", "description": "Structured enterprise SPAs." },
           "react": { "name": "React", "description": "Interactive component-based UIs." },
-          "tailwind": { "name": "Tailwind CSS", "description": "Utility styles and responsive design." }
+          "tailwind": { "name": "Tailwind CSS", "description": "Utility styles and responsive design." },
+          "shopify": { "name": "Shopify (Liquid)", "description": "E-commerce stores and custom theme sections." },
+          "wordpress": { "name": "WordPress", "description": "Websites, WooCommerce, and Elementor optimization." }
         }
       },
       "databases": {
@@ -89,7 +91,7 @@
         "tools": {
           "docker": { "name": "Docker", "description": "Containers and reproducible deployment." },
           "aws": { "name": "AWS", "description": "Cloud services and scalable hosting." },
-          "linux": { "name": "Linux (CyberPanel / OpenLiteSpeed)", "description": "Server administration and hosting." },
+          "linux": { "name": "Linux VPS (CyberPanel / OpenLiteSpeed)", "description": "VPS server administration, DNS, and hosting." },
           "cloudflare": { "name": "Cloudflare", "description": "DNS, CDN, and network security." },
           "vercel": { "name": "Vercel", "description": "Continuous frontend deployments." },
           "git": { "name": "Git / GitHub", "description": "Version control and collaboration." },
@@ -120,6 +122,16 @@
       "title": "Enterprise REST API",
       "description": "Modular backend service with layered architecture, relational persistence, and containerized deployment.",
       "stack": ["Java 17", "Spring Boot 3", "Spring Data JPA", "MySQL", "Docker"]
+    },
+    "clientWork": {
+      "title": "Client Work · Shopify",
+      "subtitle": "Stores and sites where I handled design and customization during client engagements.",
+      "liveStore": "Live store",
+      "nuo": {
+        "title": "Nuo Skin Lab — Shopify E-commerce",
+        "description": "Full design and custom storefront development on Shopify for an El Creativo Web client during my service agreement, building tailored sections with Liquid, HTML5, CSS3, and JavaScript. Ongoing maintenance and post-handoff updates remained with the client/agency upon completion of my engagement.",
+        "stack": ["Shopify", "Liquid", "HTML5", "CSS3", "JavaScript"]
+      }
     }
   },
   "Certificates": {
