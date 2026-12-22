@@ -32,6 +32,8 @@
   "Contact": {
     "nameLabel": "Nombre",
     "emailLabel": "Correo electrónico",
+    "linkedinFieldLabel": "LinkedIn (opcional)",
+    "linkedinPlaceholder": "https://linkedin.com/in/tu-perfil",
     "messageLabel": "Mensaje",
     "submitButton": "Enviar mensaje",
     "sending": "Enviando...",

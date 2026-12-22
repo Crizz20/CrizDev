@@ -179,6 +179,7 @@ export default function HomePage() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    linkedin: "",
     message: "",
   });
   const [status, setStatus] = useState("");
@@ -205,6 +206,7 @@ export default function HomePage() {
         {
           name: formData.name,
           email: formData.email,
+          linkedin: formData.linkedin.trim() || "No proporcionado",
           message: formData.message,
           time: new Date().toLocaleString(),
         },
@@ -213,7 +215,7 @@ export default function HomePage() {
       .then(() => {
         setStatus(tContact("successMessage"));
         setStatusType("success");
-        setFormData({ name: "", email: "", message: "" });
+        setFormData({ name: "", email: "", linkedin: "", message: "" });
         setIsSending(false);
 
         setTimeout(() => {
@@ -752,6 +754,24 @@ export default function HomePage() {
                     value={formData.email}
                     onChange={handleChange}
                     required
+                    className="w-full rounded-xl border border-zinc-800 bg-zinc-950/60 px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 transition-colors focus:border-emerald-500/60 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="linkedin"
+                    className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-zinc-400"
+                  >
+                    {tContact("linkedinFieldLabel")}
+                  </label>
+                  <input
+                    type="url"
+                    name="linkedin"
+                    value={formData.linkedin}
+                    onChange={handleChange}
+                    required={false}
+                    placeholder={tContact("linkedinPlaceholder")}
                     className="w-full rounded-xl border border-zinc-800 bg-zinc-950/60 px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 transition-colors focus:border-emerald-500/60 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
                   />
                 </div>
